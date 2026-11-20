@@ -7,69 +7,39 @@ subtitle: Why you want to work with me
 <a href="/resources/Josh_Gannon_Resume.pdf" target="_blank" rel="noopener noreferrer">Open my resume (PDF)</a>
 
 # SUMMARY
-Network security engineer with 10+ years of experience designing and implementing firewall, endpoint, and
-SD-WAN solutions across enterprise and SMB environments. Deep hands-on expertise in Fortinet and SonicWall
-platforms, with demonstrated ability to operate at scale - including a 500% improvement in multi-site firewall
-deployment efficiency. Experienced in leading escalations, integrating AI tooling into engineering workflows, and
-guiding teams on security best practices. Open for work.
 
-## Core Competecies
-Firewall and Network Architecture & Deployment/Implementation · SD-WAN Design · Security Risk
-Assessment and Remediation · Endpoint Security (EDR/AV) · VPN & Secure Remote Access · Incident
-Response & Breach Investigation · Network Segmentation · NGFW Policy Design · AI Agent Development &
-QA · Escalation Engineering · MSP & Multi-Tenant Environments · Bash Scripting · Linux Server
-Management · Security Best Practice Design · SIEM Integration · Cloud-IAM
+I secure networks for a living - and I've been doing it for over a decade across MSP, enterprise, and consulting environments.
+
+## Core Competencies
+
+Firewall and Network Architecture & Deployment/Implementation · SD-WAN Design · Security Risk Assessment and Remediation · Endpoint Security (EDR/AV) · VPN & Secure Remote Access · Incident Response & Breach Investigation · Network Segmentation · NGFW Policy Design · AI Agent Development & QA · Escalation Engineering · MSP & Multi-Tenant Environments · Bash Scripting · Linux Server Management · Security Best Practice Design · SIEM Integration · Cloud-IAM
 
 ## ABOUT
-• I secure networks for a living - and I've been doing it for over a decade across MSP, enterprise, and consulting environments.
 
-• My core is firewall architecture: Fortinet, SonicWall, SD-WAN, NGFW policy design, endpoint protection. I've worked everything from active breach response to building deployment systems that cut engineer workload by 500% across thousands of managed firewalls.
+• My core is firewall architecture: Fortinet, SonicWall, SD-WAN, NGFW policy design, endpoint protection. I've worked everything from active breach response to building deployment systems across thousands of managed firewalls.
 
 • More recently I've been integrating AI tooling into security workflows - building agents that help teams troubleshoot faster, catch firmware bugs earlier, and automate configuration builds without introducing risk.
-
-• Currently consulting through Vonvoo, focused on securing high-value personal and digital assets.
 
 • I'm available for full time work. If you're working on something in network security, endpoint protection, or security automation - let's connect.
 
 ## EXPERIENCE
 
-##### Logically: Remote - August2021-April2026
-Security Implementation Engineer:  
+##### Exigo Technology Services: 2026-08 - Present
 
-• Promoted into a formalized senior implementation role within the engineering org.
+Senior System Engineer:
 
-• Developed and maintained AI agents to assist engineers with troubleshooting, security best practices,
-firmware vulnerability tracking, and configuration automation - reducing manual investigation time.
+• Deploying multiple multi-site rollouts, utilizing net-new Fortinet Security Fabric solutions (FortiGate, FortiManager, FortiAnalyzer, FortiSwitch, and FortiAP) and integrating them into existing client architectures from high-level implementation down to VLAN segmentation and endpoint provisioning.
 
-• Established and refined QA processes and guardrails for AI agent outputs, ensuring reliability and accuracy
-grounded in real-world security experience. 
+• Enforce modern authentication best practices across client deployments by implementing SAML SSO and Microsoft Entra ID integration.
 
-Network Security Engineer II:  
+• Automate SSL/TLS lifecycle management with Let's Encrypt certificates.
 
-• Architected and delivered new customer firewall and network security deployments; hardened and
-optimized existing environments.
+• Serve as a final technical escalation point, overseeing ongoing network stability.
 
-• Designed and implemented a scalable deployment system that increased team efficiency by 500% across
-thousands of managed firewalls.
-
-• Served as Lead Engineer for Arctic Wolf Aurora Protect and Focus (NextGen AV/EDR platform), owning
-rollout, configuration standards, and escalation handling.
-
-• Acted as Escalations Engineer for the most complex and high-severity customer issues across the team.
-
-• Core platforms: SonicWall, Fortinet, ExtremeCloud IQ, Arctic Wolf Aurora.  
-
-Network Security Engineer I:  
-
-• Handled inbound technical cases for cybersecurity breaches, network traffic issues, and new security
-configurations across a managed customer base.
-
-• Investigated and resolved firewall misconfigurations, policy gaps, and connectivity failures in complex
-multi-site environments.
-
-• Core platforms: SonicWall, Fortinet, ExtremeCloud IQ.
+• High-efficiency collaboration across Customer Service, Teammates, TAM, and Leadership, in a full-stack MSP support environment.
 
 ##### Lab - continuous
+
 Recently:  
 Secure, private hosting of Open Source LLM agents  
 Fortinet
@@ -77,40 +47,61 @@ Fortinet
 Previously:  
 Benefiting mostly from the Open Source communities and donating to them when possible. Netgate/pfsense, Hyper-V, Linux terminal, Docker Compose, Nginx, LetsEncrypt, Fail2ban, Rclone, custom logging and creating actions based on those logs with Regex, Cloudflare Proxy/Firewall. Customized and hosting this and a few other websites on Github Pages with the beautiful-jekyll repository.
 
-##### ADT Cybersecurity SMB: Remote - Nov2018-July2021
+##### Logically: Remote - 2021-08 - 2026-04
 
-NOC Engineer:  
+Security Implementation Engineer: 2025-12 - 2026-04
 
-• Provided 24/7 inbound support for SMB customers facing active security incidents, network outages, and
-firewall configuration needs.
+• Promoted into a formalized senior implementation role within the engineering org.
 
-• Spearheaded rapid deployment of Secure Remote Access solutions for customers transitioning to remote
-operations during COVID-19.
+• Developed and maintained AI agents to assist engineers with troubleshooting, security best practices, firmware vulnerability tracking, and configuration automation - reducing manual investigation time.
+
+• Established and refined QA processes and guardrails for AI agent outputs, ensuring reliability and accuracy grounded in real-world security experience.
+
+• Developed and implemented automation techniques for firewall configuration.
+
+Network Security Engineer II: 2023-07 - 2025-12
+
+• Architected and delivered new customer firewall and network security deployments; hardened and optimized existing environments.
+
+• Designed and implemented a scalable deployment system that increased team efficiency by 500% across thousands of managed firewalls.
+
+• Served as Lead Engineer for Arctic Wolf Aurora Protect and Focus (NextGen AV/EDR platform), owning rollout, configuration standards, and escalation handling.
+
+• Acted as Escalations Engineer for the most complex and high-severity customer issues across the team.
+
+• Core platforms: SonicWall, Fortinet, ExtremeCloud IQ, Arctic Wolf Aurora.
+
+Network Security Engineer: 2021-08 - 2023-07
+
+• Handled inbound technical cases for cybersecurity breaches, network traffic issues, and new security configurations across a managed customer base.
+
+• Investigated and resolved firewall misconfigurations, policy gaps, and connectivity failures in complex multi-site environments.
+
+• Core platforms: SonicWall, Fortinet, ExtremeCloud IQ.
+
+##### ADT Cybersecurity SMB: Remote - 2018-11 - 2021-07
+
+NOC Engineer:
+
+• Provided 24/7 inbound support for SMB customers facing active security incidents, network outages, and firewall configuration needs.
+
+• Spearheaded rapid deployment of Secure Remote Access solutions for customers transitioning to remote operations during COVID-19.
 
 • Delivered in-depth technical onboarding and mentorship to new NOC team members.
 
-• Core platforms: SonicWall + GMS, FortiGate, Cisco ASA Firepower with FMC, Netgear managed switches,
-enterprise Wi-Fi.
+• Core platforms: SonicWall + GMS, FortiGate, Cisco ASA Firepower with FMC, Netgear managed switches, enterprise Wi-Fi.
 
-##### NWG Solutions: Charlottesville, VA - Aug2015-Aug2018
+##### NWG Solutions: Charlottesville, VA - 2015-08 - 2018-08
 
-• Systems Administrator (1.5 yrs): Delivered full-stack MSP support for SMB clients. Led recovery of multiple
-ransomware-compromised environments via bare-metal server restore. Authored proof-of-concept recovery
-runbooks and prevention documentation. Daily scope covered AD, DHCP, DNS, LDAP, Exchange, Office
-365, Azure AD Connect, SSL VPN, and SQL-backed applications.
+• Systems Administrator (2017-02 - 2018-08): Delivered full-stack MSP support for SMB clients. Led recovery of multiple ransomware-compromised environments via bare-metal server restore. Authored and deployed proof-of-concept recovery runbooks and prevention documentation for ransomware incidents. Daily scope covered AD-DS, DHCP, DNS, LDAP, Exchange, Office 365, Azure AD Connect, SSL VPN, and SQL-backed applications.
 
-• NOC Administrator (1.5 yrs): Sole NOC employee responsible for 200+ servers and 2,000+ workstations.
-Built Dell hardware monitoring improvements, custom Synology NAS monitoring via SNMP, and managed
-StorageCraft/BackupExec backup infrastructure. Developed a fully automated Group Policy startup script for
-managed services software deployment; documented end-to-end. Trained successor before transitioning to
-field work.
+• NOC Administrator (2015-08 - 2017-01): Sole NOC employee responsible for 200+ servers and 2,000+ workstations. Built Dell hardware monitoring improvements, custom Synology NAS monitoring via SNMP, and managed StorageCraft/BackupExec backup infrastructure. Developed a fully automated Group Policy startup script for managed services software deployment; documented end-to-end. Trained successor before promotion to Systems Administrator.
 
-##### CvilleITPros: Charlottesville, VA - 2014-July2015
+##### CvilleITPros: Charlottesville, VA - 2014-01 - 2015-08
 
-Cofounder and Technician:  
+Cofounder and Computer Technician:
 
-• Co-founded an IT services company supporting small businesses, residential clients, and university
-customers in the Charlottesville area.
+• Co-founded an IT services company supporting small businesses, residential clients, and university customers in the Charlottesville area.
 
 <br/><br/>
 
@@ -118,7 +109,7 @@ customers in the Charlottesville area.
 
 Piedmont Virginia Community College: (2014 Graduate)
 
-• Computer Science: Associate of Science:  
+• Computer Science: Associate of Science:
 
 • • Focus in C++ and Java
 
@@ -135,7 +126,3 @@ SonicWall: Network Security Administrator (SNSA)
 Cylance: Certified Administrator
 
 Microsoft: MCP
-
-
-
-
