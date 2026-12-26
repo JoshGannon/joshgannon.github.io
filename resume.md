@@ -28,9 +28,7 @@ Firewall and Network Architecture & Deployment/Implementation · SD-WAN Design �
 
 Senior System Engineer: 2026-08 - 2026-12
 
-• Delivered a 7-site Fortinet Security Fabric rollout (FortiGate, FortiManager, FortiAnalyzer) in a highly complex industrial environment. Integrated these with the client's existing architecture, from high-level design through VLAN segmentation and endpoint provisioning.
-
-• Achieved full uptime after go-live by building redundancy at every layer of the network edge, using FortiGate SD-WAN for internet and site-to-site VPN connectivity, with strong visibility/alerting and logging across all locations.
+• Delivered a 7-site Fortinet Security Fabric rollout (FortiGate, FortiManager, FortiAnalyzer) in a highly complex industrial environment. Integrated these with the client's existing architecture, from high-level design through VLAN segmentation and endpoint provisioning. Achieved full uptime after go-live by building redundancy at every layer of the network edge, using FortiGate SD-WAN for internet and site-to-site VPN connectivity, with strong visibility/alerting and logging across all locations.
 
 • Resolved IPsec mobile VPN macOS client authentication issues to make the solution production-ready. Engineered routing that kept the legacy SSL VPN available as a fallback, so users had uninterrupted remote access during migration to the new VPN.
 
