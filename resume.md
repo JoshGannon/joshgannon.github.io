@@ -24,19 +24,29 @@ Firewall and Network Architecture & Deployment/Implementation · SD-WAN Design �
 
 ## EXPERIENCE
 
-##### Exigo Technology Services: 2026-08 - Present
+##### Exigo Technology Services: Remote
 
-Senior System Engineer:
+Senior System Engineer: 2026-08 - 2026-12
 
-• Deploying multiple multi-site rollouts, utilizing net-new Fortinet Security Fabric solutions (FortiGate, FortiManager, FortiAnalyzer, FortiSwitch, and FortiAP) and integrating them into existing client architectures from high-level implementation down to VLAN segmentation and endpoint provisioning.
+• Delivered a 7-site Fortinet Security Fabric rollout (FortiGate, FortiManager, FortiAnalyzer) in a highly complex industrial environment. Integrated these with the client's existing architecture, from high-level design through VLAN segmentation and endpoint provisioning.
 
-• Enforce modern authentication best practices across client deployments by implementing SAML SSO and Microsoft Entra ID integration.
+• Achieved full uptime after go-live by building redundancy at every layer of the network edge, using FortiGate SD-WAN for internet and site-to-site VPN connectivity, with strong visibility/alerting and logging across all locations.
 
-• Automate SSL/TLS lifecycle management with Let's Encrypt certificates.
+• Resolved IPsec mobile VPN macOS client authentication issues to make the solution production-ready. Engineered routing that kept the legacy SSL VPN available as a fallback, so users had uninterrupted remote access during migration to the new VPN.
 
-• Serve as a final technical escalation point, overseeing ongoing network stability.
+• Delivered an initial site as template for a many-site rollout (FortiGate, FortiManager, FortiAnalyzer, FortiSwitch, FortiAP), and upgraded Wi-Fi to modern authentication using SAML SSO with Microsoft Entra ID, plus a EULA disclaimer prompt.
 
-• High-efficiency collaboration across Customer Service, Teammates, TAM, and Leadership, in a full-stack MSP support environment.
+• Automated SSL/TLS certificate lifecycle management for FortiGate-facing certificates, including IPsec mobile VPN with Let's Encrypt, eliminating manual renewals and the risk of expired certificates.
+
+• Administered and maintained Azure-hosted servers for client environments.
+
+• Managed client endpoints and data protection using Kaseya's Datto RMM, BCDR (backup and disaster recovery), and related products.
+
+• Investigated and resolved security incidents as they arose, restoring normal operations and strengthening client security posture.
+
+• Served as a final technical escalation point for network and security issues and kept client environments stable.
+
+• Worked with Customer Service, teammates, TAM, and leadership in a full-stack MSP environment.
 
 ##### Lab - continuous
 
